@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import heroImage from "./assets/hero.jpg";
+import heroImage from "./assets/hero.png";
 import Gallery from "./components/Gallery";
 import ScrollProgress from "./components/ScrollProgress";
 
